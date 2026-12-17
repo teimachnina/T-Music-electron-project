@@ -1,0 +1,123 @@
+/* Reset defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Window container */
+.window {
+    background: #fff;
+    width: 700px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Header & Footer toolbars */
+.toolbar {
+    background: linear-gradient(135deg, #51c4f6, #51c4f6);
+    color: #fff;
+    padding: 15px;
+}
+
+.toolbar-header,
+.toolbar-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Buttons inside toolbar */
+.btn {
+    background: transparent;
+    border: none;
+    color: #f94bc7;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 0 8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    border-radius: 8px;
+    padding: 8px 10px;
+}
+
+.btn:hover {
+    background: rgba(241, 66, 157, 0.2);
+    transform: scale(1.05);
+}
+
+.btn-large {
+    font-size: 20px;
+}
+
+/* Active button */
+.active {
+    background: #f94bc7;
+}
+
+/* Window content */
+.window-content {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+/* Audio / File Input */
+audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+/* Playlist table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+thead {
+    background: #f94bc7;
+    
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    font-size: 15px;
+    color: #333;
+}
+
+tbody tr {
+    transition: background 0.2s;
+}
+
+tbody tr:hover {
+    background: #f1f5f9;
+}
+
+/* Extra padding */
+.padding-more {
+    padding: 10px;
+}
+
+h4 {
+    color: #374151;
+    margin-bottom: 10px;
+}
